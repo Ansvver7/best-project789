@@ -1,0 +1,54 @@
+,semester,day,time,course,name,group,room,teacher
+0,4,Mo,08:30,MAT 205,Ordinary differential equations ,[01-N],E221,"Aiman Shakulikova, Candidate of Science"
+1,4,Mo,09:30,MAT 205,Ordinary differential equations ,[01-N],E221,"Aiman Shakulikova, Candidate of Science"
+2,4,Mo,10:30,MDE 134,Turkish Language 4 (А2 level) ,[34-P],VR 100,"Gulzhazira Kanashayeva, PhD"
+3,4,Mo,11:30,MDE 134,Turkish Language 4 (А2 level) ,[34-P],VR 100,"Gulzhazira Kanashayeva, PhD"
+4,4,Mo,14:30,CSS 206,Database Management Systems 1 ,[01-N],D214,Altynbek Amirzhanov
+5,4,Mo,15:30,CSS 206,Database Management Systems 1 ,[05-P],F202,Altynbek Amirzhanov
+6,4,Mo,16:30,CSS 206,Database Management Systems 1 ,[05-P],F202,Altynbek Amirzhanov
+7,4,Tu,16:30,MDE 154,Module of Social and Political Knowledge  (Psychology) ,[05-N],VR 4,Yelnura Autalipova
+8,4,Th,09:30,SDS 205,Statistics and its Applications 2 ,[01-N],VR 51,"Gulsim Darkenbayeva, PhD"
+9,4,Th,10:30,SDS 205,Statistics and its Applications 2 ,[01-N],VR 51,"Gulsim Darkenbayeva, PhD"
+10,4,Fr,09:30,MAT 128,Number theory ,[01-N],D116,"Bekzat Zhakhayev, PhD"
+11,4,Fr,10:30,MAT 128,Number theory ,[01-N],D116,"Bekzat Zhakhayev, PhD"
+12,4,Fr,16:30,MAT 128,Number theory ,[04-P],G101,"Bekzat Zhakhayev, PhD"
+13,4,Fr,19:30,MDE 294,Physical Education 4 ,[10-P],SH 1,Bagdaulet Mukhammedov
+14,4,Sa,08:30,MAT 205,Ordinary differential equations ,[07-P],F202,Olzhas Umbetbayev
+15,4,Sa,09:30,MAT 205,Ordinary differential equations ,[07-P],F202,Olzhas Umbetbayev
+16,4,Sa,11:30,SDS 205,Statistics and its Applications 2 ,[05-P],F101,Imangali Oryngaliyev
+17,4,Sa,12:30,SDS 205,Statistics and its Applications 2 ,[05-P],F101,Imangali Oryngaliyev
+18,5,Mo,09:30,SDS 301,Modern Regression Analysis 1 ,[01-N],"I 310, I 311",Arailym Raikhankyzy
+19,5,Mo,10:30,SDS 301,Modern Regression Analysis 1 ,[01-N],"I 310, I 311",Arailym Raikhankyzy
+20,5,Mo,12:30,CSS 305,Database Management Systems 2 ,[01-N],I 102,Gulnara Saimassay
+21,5,Mo,13:30,CSS 305,Database Management Systems 2 ,[01-N],I 102,Gulnara Saimassay
+22,5,Mo,14:30,CSS 305,Database Management Systems 2 ,[04-P],F204,Gulnara Saimassay
+23,5,Mo,15:30,CSS 330,Data wrangling and visualization ,[01-N],"I 211, I 212",Yernar Akhmetbek
+24,5,Mo,16:30,CSS 330,Data wrangling and visualization ,[01-N],"I 211, I 212",Yernar Akhmetbek
+25,5,Tu,08:30,MDE 161,Еconomy ,[14-N],D218,Sholpan Kuandykova
+26,5,Tu,09:30,MDE 161,Еconomy ,[14-N],D218,Sholpan Kuandykova
+27,5,Tu,10:30,MAT 364,Cryptography ,[03-N],I 202,Nargiza Tazabekova
+28,5,Tu,11:30,MAT 364,Cryptography ,[03-N],I 202,Nargiza Tazabekova
+29,5,Tu,12:30,MCM 302,Numerical methods ,[01-N],G304,"Aleksei Kavokin, Candidate of Science"
+30,5,Tu,13:30,MCM 302,Numerical methods ,[01-N],G304,"Aleksei Kavokin, Candidate of Science"
+31,5,Tu,14:30,CSS 330,Data wrangling and visualization ,[04-P],I 102,Yernar Akhmetbek
+32,5,Tu,16:30,MCM 302,Numerical methods ,[04-P],F305,Kazhymurat Berikbayev
+33,5,Th,14:30,MDE 161,Еconomy ,[15-P],G103,Sholpan Kuandykova
+34,5,Th,16:30,MAT 364,Cryptography ,[04-P],G103,Nargiza Tazabekova
+35,5,Fr,15:30,SDS 301,Modern Regression Analysis 1 ,[03-P],G301,Arailym Raikhankyzy
+36,5,Fr,16:30,SDS 301,Modern Regression Analysis 1 ,[03-P],G301,Arailym Raikhankyzy
+37,6,Mo,12:30,SDS 302,Modern Regression Analysis 2 ,[01-N],D214,Arailym Raikhankyzy
+38,6,Mo,13:30,SDS 302,Modern Regression Analysis 2 ,[01-N],D214,Arailym Raikhankyzy
+39,6,Mo,14:30,MAT 344,Testing of statistical hypotheses ,[02-N],E117,"Amine Sbai, PhD"
+40,6,Mo,15:30,MAT 344,Testing of statistical hypotheses ,[02-N],E117,"Amine Sbai, PhD"
+41,6,Tu,09:30,MAT 445,Game theory ,[01-N],D214,Nargiza Tazabekova
+42,6,Tu,10:30,MAT 445,Game theory ,[01-N],D214,Nargiza Tazabekova
+43,6,Tu,13:30,MAT 344,Testing of statistical hypotheses ,[07-P],F302,"Amine Sbai, PhD"
+44,6,Tu,14:30,MAT 344,Testing of statistical hypotheses ,[07-P],F302,"Amine Sbai, PhD"
+45,6,Tu,15:30,CSS 324,Introduction to Machine Learning ,[02-N],E117,Zhaniya Medeuova
+46,6,Tu,16:30,CSS 324,Introduction to Machine Learning ,[02-N],E117,Zhaniya Medeuova
+47,6,We,15:30,MDE 153,Module of Social and Political Knowledge  (Cultural Studies) ,[06-N],VR 44,Doszhan Kaliyev
+48,6,Fr,13:30,SDS 302,Modern Regression Analysis 2 ,[04-P],F304,Arailym Raikhankyzy
+49,6,Fr,14:30,SDS 302,Modern Regression Analysis 2 ,[04-P],F304,Arailym Raikhankyzy
+50,6,Fr,15:30,CSS 324,Introduction to Machine Learning ,[08-P],F102,Zhaniya Medeuova
+51,6,Fr,16:30,CSS 324,Introduction to Machine Learning ,[08-P],F102,Zhaniya Medeuova
+52,6,Fr,17:30,MAT 445,Game theory ,[02-P],F301,Nargiza Tazabekova
