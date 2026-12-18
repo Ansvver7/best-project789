@@ -1,4 +1,5 @@
 # best-project789
+## to be improved
 Goal of the project: Analyze university students' attendance behaviour, test for hypotheses and gain valuable insights.
 In this project I have collected data like student's course schedule, gate entry and attendance records from the university portal. All the participants whose records were collected were informed and agreed to share access to such with me for scientific purposes! Since such information is clearly personal, sharing it would violate their privacy rights, thus, only a small anonymized sample for demonstration is attached to the repository.
 Data collection step. 
